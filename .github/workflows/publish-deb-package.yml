@@ -1,8 +1,4 @@
-on:
-  push:
-    tags:
-      - '*'
-
+on: workflow_dispatch
 name: Build and publish Debian package
 
 jobs:
