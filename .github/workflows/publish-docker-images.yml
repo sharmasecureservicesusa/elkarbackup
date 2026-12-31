@@ -1,9 +1,5 @@
 name: Publish Docker images
-on:
-  push:
-    tags:
-      - 'v*'
-
+on: workflow_dispatch
 jobs:
   main:
     runs-on: ubuntu-latest
